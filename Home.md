@@ -1,3 +1,3 @@
 # Introduction
 # Overview
-# Frequently Asked Questions
+# FAQ
